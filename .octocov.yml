@@ -1,8 +1,6 @@
 coverage:
   paths:
     - coverage_report.lcov
-  badge:
-    path: coverage.svg
 push:
   if: is_default_branch
   message: 'docs: update by octocov [skip ci]'
